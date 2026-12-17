@@ -1,9 +1,9 @@
 
 <p align="center">
     <img
-        src="./profile/assets/banner-devStudio.png"
+        src="./profile/assets/rodape_devStudio.png"
         alt="Dev Studio — Since 2026"
-        width="280"
+        width="100%"
     />
 </p>
 
@@ -72,7 +72,7 @@ Centralizar os recursos institucionais e estabelecer padrões reutilizáveis par
 
 <p align="center">
     <img
-        src="./profile/assets/gradiente-devStudio.png"
+        src="./profile/assets/rodape_gradiente.png"
         alt="Dev Studio Gradient"
         width="100%"
     />

@@ -1,9 +1,9 @@
 
 <p align="center">
     <img
-        src="./assets/banner-devStudio.png"
+        src="./assets/rodape_devStudio.png"
         alt="Dev Studio — Since 2026"
-        width="380"
+        width="100%"
     />
 </p>
 
@@ -278,7 +278,7 @@ Tecnologias que compõem o ecossistema de desenvolvimento planejado para os prod
 
 <p align="center">
     <img
-        src="./assets/gradiente-devStudio.png"
+        src="./assets/rodape_gradiente.png"
         alt="Dev Studio Gradient"
         width="100%"
     />
