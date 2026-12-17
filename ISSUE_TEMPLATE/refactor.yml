@@ -1,0 +1,70 @@
+
+name: Refactoring
+description: Melhoria da qualidade e estrutura do código.
+title: "[REFACTOR] "
+labels: ["refactor"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Dev Studio — Refactoring
+        A refatoração deve preservar o comportamento
+        funcional existente.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema identificado
+      description: Descreva o problema estrutural ou dívida técnica.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposta de melhoria
+    validations:
+      required: true
+
+  - type: dropdown
+    id: principles
+    attributes:
+      label: Princípios aplicados
+      multiple: true
+      options:
+        - Clean Code
+        - SOLID
+        - Object Calisthenics
+        - Clean Architecture
+        - DRY
+        - KISS
+        - YAGNI
+        - Design Patterns
+        - Performance
+        - Security
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Arquivos e componentes afetados
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impactos e riscos
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de aceitação
+      placeholder: |
+        - [ ] Comportamento funcional preservado
+        - [ ] Código revisado
+        - [ ] Testes existentes aprovados
+        - [ ] Novos testes adicionados, se necessário
+        - [ ] Documentação atualizada, se necessário
+    validations:
+      required: true

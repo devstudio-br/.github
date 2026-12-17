@@ -1,0 +1,81 @@
+
+name: Bug Report
+description: Registro de erros e comportamentos inesperados.
+title: "[BUG] "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Dev Studio — Bug Report
+        Forneça informações suficientes para reproduzir o erro.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição do problema
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Acesse...
+        2. Clique em...
+        3. Observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportamento atual
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Ambiente
+      options:
+        - Development
+        - Testing
+        - Staging
+        - Production
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severidade
+      options:
+        - Critical
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Versão da aplicação
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidências
+      description: |
+        Adicione screenshots e logs.
+        Remova credenciais e informações sensíveis.

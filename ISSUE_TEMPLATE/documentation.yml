@@ -1,0 +1,60 @@
+
+name: Documentation
+description: Criação ou atualização de documentação.
+title: "[DOCS] "
+labels: ["documentation"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Dev Studio — Documentation
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo da documentação
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Tipo de documentação
+      multiple: true
+      options:
+        - README
+        - Requirements
+        - Architecture
+        - Database
+        - API
+        - User Guide
+        - Testing
+        - DevOps
+        - Project Management
+    validations:
+      required: true
+
+  - type: textarea
+    id: changes
+    attributes:
+      label: Alterações necessárias
+    validations:
+      required: true
+
+  - type: textarea
+    id: files
+    attributes:
+      label: Arquivos relacionados
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de aceitação
+      placeholder: |
+        - [ ] Conteúdo atualizado
+        - [ ] Links validados
+        - [ ] Exemplos revisados
+        - [ ] Padronização visual
+    validations:
+      required: true

@@ -1,0 +1,11 @@
+
+blank_issues_enabled: false
+
+contact_links:
+  - name: Dev Studio
+    url: https://github.com/devstudio-br
+    about: Conheça a organização e seus projetos.
+
+  - name: Support
+    url: https://github.com/devstudio-br/.github/blob/main/SUPPORT.md
+    about: Consulte as orientações de suporte.

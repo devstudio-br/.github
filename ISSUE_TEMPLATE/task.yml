@@ -1,0 +1,68 @@
+
+name: Technical Task
+description: Registro de atividades técnicas.
+title: "[TASK] "
+labels: ["task"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Dev Studio — Technical Task
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo
+      description: Descreva o objetivo da atividade.
+    validations:
+      required: true
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Descrição técnica
+      description: Detalhe o trabalho necessário.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área técnica
+      multiple: true
+      options:
+        - Frontend
+        - Backend
+        - Database
+        - Infrastructure
+        - DevOps
+        - Testing
+        - Security
+        - Configuration
+    validations:
+      required: true
+
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Checklist de implementação
+      placeholder: |
+        - [ ] Implementação
+        - [ ] Validação
+        - [ ] Testes
+        - [ ] Documentação
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de conclusão
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependências
